@@ -1,0 +1,340 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000021 /* VastBarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000011 /* VastBarApp.swift */; };
+		A00000000000000000000022 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012 /* AppState.swift */; };
+		A00000000000000000000023 /* VastModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013 /* VastModels.swift */; };
+		A00000000000000000000024 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014 /* KeychainStore.swift */; };
+		A00000000000000000000025 /* RefreshCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015 /* RefreshCoordinator.swift */; };
+		A00000000000000000000026 /* VastAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000016 /* VastAPIClient.swift */; };
+		A00000000000000000000027 /* DashboardFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000017 /* DashboardFormatting.swift */; };
+		A00000000000000000000028 /* InstanceRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000018 /* InstanceRowView.swift */; };
+		A00000000000000000000029 /* MenuBarContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000019 /* MenuBarContentView.swift */; };
+		A0000000000000000000002A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001A /* SettingsView.swift */; };
+		A0000000000000000000002B /* VastLogoMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000000000000000000001B /* VastLogoMark.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000011 /* VastBarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VastBarApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000012 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		A00000000000000000000013 /* VastModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VastModels.swift; sourceTree = "<group>"; };
+		A00000000000000000000014 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		A00000000000000000000015 /* RefreshCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RefreshCoordinator.swift; sourceTree = "<group>"; };
+		A00000000000000000000016 /* VastAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VastAPIClient.swift; sourceTree = "<group>"; };
+		A00000000000000000000017 /* DashboardFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardFormatting.swift; sourceTree = "<group>"; };
+		A00000000000000000000018 /* InstanceRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstanceRowView.swift; sourceTree = "<group>"; };
+		A00000000000000000000019 /* MenuBarContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarContentView.swift; sourceTree = "<group>"; };
+		A0000000000000000000001A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A0000000000000000000001B /* VastLogoMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VastLogoMark.swift; sourceTree = "<group>"; };
+		A0000000000000000000001C /* VastBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VastBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000031 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000002 /* Sources */,
+				A00000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000002 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000004 /* VastBar */,
+				A00000000000000000000005 /* VastBarKit */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000001C /* VastBar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000004 /* VastBar */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000011 /* VastBarApp.swift */,
+			);
+			path = VastBar;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000005 /* VastBarKit */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000006 /* App */,
+				A00000000000000000000007 /* Models */,
+				A00000000000000000000008 /* Services */,
+				A00000000000000000000009 /* UI */,
+			);
+			path = VastBarKit;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000006 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000012 /* AppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000007 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000013 /* VastModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000008 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000014 /* KeychainStore.swift */,
+				A00000000000000000000015 /* RefreshCoordinator.swift */,
+				A00000000000000000000016 /* VastAPIClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000009 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000017 /* DashboardFormatting.swift */,
+				A00000000000000000000018 /* InstanceRowView.swift */,
+				A00000000000000000000019 /* MenuBarContentView.swift */,
+				A0000000000000000000001A /* SettingsView.swift */,
+				A0000000000000000000001B /* VastLogoMark.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000041 /* VastBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000051 /* Build configuration list for PBXNativeTarget "VastBar" */;
+			buildPhases = (
+				A00000000000000000000030 /* Sources */,
+				A00000000000000000000031 /* Frameworks */,
+				A00000000000000000000032 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VastBar;
+			productName = VastBar;
+			productReference = A0000000000000000000001C /* VastBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000040 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2641;
+				LastUpgradeCheck = 2641;
+				TargetAttributes = {
+					A00000000000000000000041 = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+				};
+			};
+			buildConfigurationList = A00000000000000000000050 /* Build configuration list for PBXProject "VastBar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A00000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000041 /* VastBar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000032 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000030 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000021 /* VastBarApp.swift in Sources */,
+				A00000000000000000000022 /* AppState.swift in Sources */,
+				A00000000000000000000023 /* VastModels.swift in Sources */,
+				A00000000000000000000024 /* KeychainStore.swift in Sources */,
+				A00000000000000000000025 /* RefreshCoordinator.swift in Sources */,
+				A00000000000000000000026 /* VastAPIClient.swift in Sources */,
+				A00000000000000000000027 /* DashboardFormatting.swift in Sources */,
+				A00000000000000000000028 /* InstanceRowView.swift in Sources */,
+				A00000000000000000000029 /* MenuBarContentView.swift in Sources */,
+				A0000000000000000000002A /* SettingsView.swift in Sources */,
+				A0000000000000000000002B /* VastLogoMark.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000060 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A00000000000000000000061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A00000000000000000000070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VastBar;
+				INFOPLIST_KEY_CFBundleIdentifier = ai.codex.VastBar;
+				INFOPLIST_KEY_CFBundleName = VastBar;
+				INFOPLIST_KEY_CFBundlePackageType = APPL;
+				INFOPLIST_KEY_CFBundleShortVersionString = 1.0;
+				INFOPLIST_KEY_CFBundleVersion = 1;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_LSUIElement = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.codex.VastBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A00000000000000000000071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VastBar;
+				INFOPLIST_KEY_CFBundleIdentifier = ai.codex.VastBar;
+				INFOPLIST_KEY_CFBundleName = VastBar;
+				INFOPLIST_KEY_CFBundlePackageType = APPL;
+				INFOPLIST_KEY_CFBundleShortVersionString = 1.0;
+				INFOPLIST_KEY_CFBundleVersion = 1;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_LSUIElement = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ai.codex.VastBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000050 /* Build configuration list for PBXProject "VastBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000060 /* Debug */,
+				A00000000000000000000061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000051 /* Build configuration list for PBXNativeTarget "VastBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000070 /* Debug */,
+				A00000000000000000000071 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000040 /* Project object */;
+}

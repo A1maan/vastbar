@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "instances_found": 1,
+  "total_instances": 3,
+  "next_token": null,
+  "instances": [
+    {
+      "id": 103,
+      "actual_status": "running",
+      "label": "Inference Node",
+      "gpu_name": "L40S",
+      "num_gpus": 1,
+      "dph_total": 1.45,
+      "ssh_host": "ssh103.vast.ai",
+      "ssh_port": 12003,
+      "public_ipaddr": "203.0.113.6",
+      "jupyter_token": "token-3",
+      "start_date": 1713513356.0,
+      "image_uuid": "vllm/vllm-openai",
+      "credit_balance": 120.45
+    }
+  ]
+}

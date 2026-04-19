@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "instances_found": 2,
+  "total_instances": 3,
+  "next_token": "page-2",
+  "instances": [
+    {
+      "id": 101,
+      "actual_status": "running",
+      "label": "Trainer A",
+      "gpu_name": "RTX 4090",
+      "num_gpus": 1,
+      "dph_total": 0.89,
+      "ssh_host": "ssh101.vast.ai",
+      "ssh_port": 12001,
+      "public_ipaddr": "203.0.113.4",
+      "jupyter_token": "token-1",
+      "start_date": 1713511356.0,
+      "image_uuid": "pytorch/pytorch:2.2",
+      "credit_balance": 120.45
+    },
+    {
+      "id": 102,
+      "actual_status": "stopped",
+      "label": "",
+      "gpu_name": "A100",
+      "num_gpus": 2,
+      "dph_total": 2.6,
+      "ssh_host": "ssh102.vast.ai",
+      "ssh_port": 12002,
+      "public_ipaddr": "203.0.113.5",
+      "jupyter_token": "token-2",
+      "start_date": 1713512356.0,
+      "image_uuid": "ubuntu:22.04",
+      "credit_balance": 120.45
+    }
+  ]
+}

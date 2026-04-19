@@ -1,0 +1,5 @@
+{
+  "id": "not-an-int",
+  "email": "broken@example.com",
+  "balance": 1
+}

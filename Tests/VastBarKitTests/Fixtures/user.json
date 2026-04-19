@@ -1,0 +1,9 @@
+{
+  "id": 12,
+  "key_id": 34,
+  "email": "user@example.com",
+  "balance": 0,
+  "credit": 120.45,
+  "ssh_key": "ssh-rsa AAAA",
+  "sid": "sid-123"
+}
