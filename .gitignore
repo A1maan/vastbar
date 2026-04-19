@@ -8,3 +8,4 @@ DerivedData/
 .netrc
 .clang-module-cache/
 *.app/
+.claude/
