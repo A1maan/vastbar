@@ -43,6 +43,23 @@ public struct VastInstance: Codable, Equatable, Identifiable, Sendable {
     public let startDate: Date?
     public let imageUUID: String?
     public let creditBalance: Double?
+    public let cpuUtil: Double?
+    public let memLimit: Double?
+    public let memUsage: Double?
+    public let vmemUsage: Double?
+    public let gpuTotalRAM: Double?
+    public let gpuRAM: Double?
+    public let gpuUtil: Double?
+    public let gpuTemp: Double?
+    public let diskName: String?
+    public let diskSpace: Double?
+    public let diskUtil: Double?
+    public let diskUsage: Double?
+    public let storageCost: Double?
+    public let storageTotalCost: Double?
+    public let currentBilling: VastInstanceBilling?
+    public let timeRemaining: String?
+    public let timeRemainingIsBid: String?
 
     enum CodingKeys: String, CodingKey {
         case id
@@ -58,6 +75,23 @@ public struct VastInstance: Codable, Equatable, Identifiable, Sendable {
         case startDate = "start_date"
         case imageUUID = "image_uuid"
         case creditBalance = "credit_balance"
+        case cpuUtil = "cpu_util"
+        case memLimit = "mem_limit"
+        case memUsage = "mem_usage"
+        case vmemUsage = "vmem_usage"
+        case gpuTotalRAM = "gpu_totalram"
+        case gpuRAM = "gpu_ram"
+        case gpuUtil = "gpu_util"
+        case gpuTemp = "gpu_temp"
+        case diskName = "disk_name"
+        case diskSpace = "disk_space"
+        case diskUtil = "disk_util"
+        case diskUsage = "disk_usage"
+        case storageCost = "storage_cost"
+        case storageTotalCost = "storage_total_cost"
+        case currentBilling = "instance"
+        case timeRemaining = "time_remaining"
+        case timeRemainingIsBid = "time_remaining_isbid"
     }
 
     public init(
@@ -73,7 +107,24 @@ public struct VastInstance: Codable, Equatable, Identifiable, Sendable {
         jupyterToken: String?,
         startDate: Date?,
         imageUUID: String?,
-        creditBalance: Double?
+        creditBalance: Double?,
+        cpuUtil: Double? = nil,
+        memLimit: Double? = nil,
+        memUsage: Double? = nil,
+        vmemUsage: Double? = nil,
+        gpuTotalRAM: Double? = nil,
+        gpuRAM: Double? = nil,
+        gpuUtil: Double? = nil,
+        gpuTemp: Double? = nil,
+        diskName: String? = nil,
+        diskSpace: Double? = nil,
+        diskUtil: Double? = nil,
+        diskUsage: Double? = nil,
+        storageCost: Double? = nil,
+        storageTotalCost: Double? = nil,
+        currentBilling: VastInstanceBilling? = nil,
+        timeRemaining: String? = nil,
+        timeRemainingIsBid: String? = nil
     ) {
         self.id = id
         self.label = label
@@ -88,6 +139,23 @@ public struct VastInstance: Codable, Equatable, Identifiable, Sendable {
         self.startDate = startDate
         self.imageUUID = imageUUID
         self.creditBalance = creditBalance
+        self.cpuUtil = cpuUtil
+        self.memLimit = memLimit
+        self.memUsage = memUsage
+        self.vmemUsage = vmemUsage
+        self.gpuTotalRAM = gpuTotalRAM
+        self.gpuRAM = gpuRAM
+        self.gpuUtil = gpuUtil
+        self.gpuTemp = gpuTemp
+        self.diskName = diskName
+        self.diskSpace = diskSpace
+        self.diskUtil = diskUtil
+        self.diskUsage = diskUsage
+        self.storageCost = storageCost
+        self.storageTotalCost = storageTotalCost
+        self.currentBilling = currentBilling
+        self.timeRemaining = timeRemaining
+        self.timeRemainingIsBid = timeRemainingIsBid
     }
 
     public init(from decoder: Decoder) throws {
@@ -104,6 +172,23 @@ public struct VastInstance: Codable, Equatable, Identifiable, Sendable {
         jupyterToken = try container.decodeIfPresent(String.self, forKey: .jupyterToken)
         imageUUID = try container.decodeIfPresent(String.self, forKey: .imageUUID)
         creditBalance = try container.decodeIfPresent(Double.self, forKey: .creditBalance)
+        cpuUtil = try container.decodeIfPresent(Double.self, forKey: .cpuUtil)
+        memLimit = try container.decodeIfPresent(Double.self, forKey: .memLimit)
+        memUsage = try container.decodeIfPresent(Double.self, forKey: .memUsage)
+        vmemUsage = try container.decodeIfPresent(Double.self, forKey: .vmemUsage)
+        gpuTotalRAM = try container.decodeIfPresent(Double.self, forKey: .gpuTotalRAM)
+        gpuRAM = try container.decodeIfPresent(Double.self, forKey: .gpuRAM)
+        gpuUtil = try container.decodeIfPresent(Double.self, forKey: .gpuUtil)
+        gpuTemp = try container.decodeIfPresent(Double.self, forKey: .gpuTemp)
+        diskName = try container.decodeIfPresent(String.self, forKey: .diskName)
+        diskSpace = try container.decodeIfPresent(Double.self, forKey: .diskSpace)
+        diskUtil = try container.decodeIfPresent(Double.self, forKey: .diskUtil)
+        diskUsage = try container.decodeIfPresent(Double.self, forKey: .diskUsage)
+        storageCost = try container.decodeIfPresent(Double.self, forKey: .storageCost)
+        storageTotalCost = try container.decodeIfPresent(Double.self, forKey: .storageTotalCost)
+        currentBilling = try container.decodeIfPresent(VastInstanceBilling.self, forKey: .currentBilling)
+        timeRemaining = try container.decodeIfPresent(String.self, forKey: .timeRemaining)
+        timeRemainingIsBid = try container.decodeIfPresent(String.self, forKey: .timeRemainingIsBid)
 
         if let timestamp = try container.decodeIfPresent(Double.self, forKey: .startDate) {
             startDate = Date(timeIntervalSince1970: timestamp)
@@ -126,6 +211,23 @@ public struct VastInstance: Codable, Equatable, Identifiable, Sendable {
         try container.encodeIfPresent(jupyterToken, forKey: .jupyterToken)
         try container.encodeIfPresent(imageUUID, forKey: .imageUUID)
         try container.encodeIfPresent(creditBalance, forKey: .creditBalance)
+        try container.encodeIfPresent(cpuUtil, forKey: .cpuUtil)
+        try container.encodeIfPresent(memLimit, forKey: .memLimit)
+        try container.encodeIfPresent(memUsage, forKey: .memUsage)
+        try container.encodeIfPresent(vmemUsage, forKey: .vmemUsage)
+        try container.encodeIfPresent(gpuTotalRAM, forKey: .gpuTotalRAM)
+        try container.encodeIfPresent(gpuRAM, forKey: .gpuRAM)
+        try container.encodeIfPresent(gpuUtil, forKey: .gpuUtil)
+        try container.encodeIfPresent(gpuTemp, forKey: .gpuTemp)
+        try container.encodeIfPresent(diskName, forKey: .diskName)
+        try container.encodeIfPresent(diskSpace, forKey: .diskSpace)
+        try container.encodeIfPresent(diskUtil, forKey: .diskUtil)
+        try container.encodeIfPresent(diskUsage, forKey: .diskUsage)
+        try container.encodeIfPresent(storageCost, forKey: .storageCost)
+        try container.encodeIfPresent(storageTotalCost, forKey: .storageTotalCost)
+        try container.encodeIfPresent(currentBilling, forKey: .currentBilling)
+        try container.encodeIfPresent(timeRemaining, forKey: .timeRemaining)
+        try container.encodeIfPresent(timeRemainingIsBid, forKey: .timeRemainingIsBid)
         try container.encodeIfPresent(startDate?.timeIntervalSince1970, forKey: .startDate)
     }
 
@@ -143,6 +245,74 @@ public struct VastInstance: Codable, Equatable, Identifiable, Sendable {
         }
 
         return "ssh -p \(sshPort) root@\(sshHost)"
+    }
+
+    public var creditRunwayText: String? {
+        normalizedNonEmpty(timeRemaining) ?? normalizedNonEmpty(timeRemainingIsBid)
+    }
+
+    public var hourlyChargeEstimate: Double? {
+        if let discountedTotalPerHour = currentBilling?.discountedTotalPerHour, discountedTotalPerHour >= 0 {
+            return discountedTotalPerHour
+        }
+
+        if let totalHour = currentBilling?.totalHour, totalHour >= 0 {
+            return totalHour
+        }
+
+        if actualStatus.lowercased() == "running", let dphTotal, dphTotal >= 0 {
+            return dphTotal
+        }
+
+        if let storageTotalCost, storageTotalCost >= 0 {
+            return storageTotalCost
+        }
+
+        return nil
+    }
+
+    public var gpuCount: Int {
+        max(numGpus ?? 1, 1)
+    }
+
+    public var gpuMemoryPerGPUInMegabytes: Double? {
+        guard let memory = gpuRAM ?? gpuTotalRAM, memory >= 0 else {
+            return nil
+        }
+
+        return memory
+    }
+
+    public var totalGPUMemoryInMegabytes: Double? {
+        guard let memory = gpuMemoryPerGPUInMegabytes else {
+            return nil
+        }
+
+        return memory * Double(gpuCount)
+    }
+
+    private func normalizedNonEmpty(_ value: String?) -> String? {
+        guard let value = value?.trimmingCharacters(in: .whitespacesAndNewlines), !value.isEmpty else {
+            return nil
+        }
+
+        return value
+    }
+}
+
+public struct VastInstanceBilling: Codable, Equatable, Sendable {
+    public let gpuCostPerHour: Double?
+    public let diskHour: Double?
+    public let totalHour: Double?
+    public let discountTotalHour: Double?
+    public let discountedTotalPerHour: Double?
+
+    enum CodingKeys: String, CodingKey {
+        case gpuCostPerHour
+        case diskHour
+        case totalHour
+        case discountTotalHour
+        case discountedTotalPerHour
     }
 }
 

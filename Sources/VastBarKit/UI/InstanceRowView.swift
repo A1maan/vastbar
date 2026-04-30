@@ -3,9 +3,11 @@ import SwiftUI
 
 public struct InstanceRowView: View {
     public let instance: VastInstance
+    private let onOpenDetails: (VastInstance) -> Void
 
-    public init(instance: VastInstance) {
+    public init(instance: VastInstance, onOpenDetails: @escaping (VastInstance) -> Void = { _ in }) {
         self.instance = instance
+        self.onOpenDetails = onOpenDetails
     }
 
     public var body: some View {
@@ -72,10 +74,21 @@ public struct InstanceRowView: View {
                         Text(DashboardFormatting.absoluteDateTime(startDate))
                     }
                 }
+
+                GridRow {
+                    Text("GPU memory")
+                        .foregroundStyle(.secondary)
+                    Text(gpuMemorySummary)
+                }
             }
             .font(.caption)
 
             HStack(spacing: 8) {
+                Button("Details") {
+                    onOpenDetails(instance)
+                }
+                .buttonStyle(.borderedProminent)
+
                 if let sshCommand = instance.sshCommand {
                     Button("Copy SSH") {
                         copyToClipboard(sshCommand)
@@ -104,6 +117,13 @@ public struct InstanceRowView: View {
         }
 
         return "Unavailable"
+    }
+
+    private var gpuMemorySummary: String {
+        DashboardFormatting.gpuMemoryUsage(
+            usage: instance.vmemUsage,
+            total: instance.totalGPUMemoryInMegabytes
+        )
     }
 
     private var statusBadge: some View {

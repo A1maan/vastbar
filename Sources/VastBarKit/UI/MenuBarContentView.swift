@@ -3,6 +3,7 @@ import SwiftUI
 
 public struct MenuBarContentView: View {
     @ObservedObject private var appState: AppState
+    @State private var selectedInstance: VastInstance?
     private let onOpenSettings: () -> Void
 
     public init(appState: AppState, onOpenSettings: @escaping () -> Void) {
@@ -30,6 +31,9 @@ public struct MenuBarContentView: View {
         .onAppear {
             appState.menuPresented()
         }
+        .sheet(item: $selectedInstance) { instance in
+            InstanceDetailView(instance: instance)
+        }
     }
 
     private var header: some View {
@@ -43,6 +47,21 @@ public struct MenuBarContentView: View {
 
                 Text("\(appState.instances.count) instance\(appState.instances.count == 1 ? "" : "s")")
                     .foregroundStyle(.secondary)
+
+                Grid(alignment: .leading, horizontalSpacing: 8, verticalSpacing: 3) {
+                    GridRow {
+                        Text("Runway")
+                            .foregroundStyle(.secondary)
+                        Text(DashboardFormatting.creditRunway(appState.estimatedCreditRunway))
+                    }
+
+                    GridRow {
+                        Text("Burn")
+                            .foregroundStyle(.secondary)
+                        Text(DashboardFormatting.hourlyRate(appState.estimatedHourlySpend))
+                    }
+                }
+                .font(.caption)
 
                 Text("Updated \(DashboardFormatting.absoluteDateTime(appState.lastUpdated))")
                     .font(.caption)
@@ -78,7 +97,9 @@ public struct MenuBarContentView: View {
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 10) {
                     ForEach(appState.instances) { instance in
-                        InstanceRowView(instance: instance)
+                        InstanceRowView(instance: instance) { selectedInstance in
+                            self.selectedInstance = selectedInstance
+                        }
                     }
                 }
             }

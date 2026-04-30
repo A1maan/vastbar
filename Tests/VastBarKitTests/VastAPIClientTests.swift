@@ -45,6 +45,16 @@ struct VastAPIClientTests {
         #expect(instances.count == 3)
         #expect(instances.map(\.id) == [101, 102, 103])
         #expect(instances[0].sshCommand == "ssh -p 12001 root@ssh101.vast.ai")
+        #expect(instances[0].gpuUtil == 62)
+        #expect(instances[0].gpuTemp == 54.4)
+        #expect(instances[0].vmemUsage == 10240)
+        #expect(instances[0].gpuCount == 1)
+        #expect(instances[0].totalGPUMemoryInMegabytes == 24576)
+        #expect(instances[0].diskSpace == 40)
+        #expect(instances[0].diskUsage == 0.25)
+        #expect(instances[0].currentBilling?.discountedTotalPerHour == 0.84)
+        #expect(instances[0].hourlyChargeEstimate == 0.84)
+        #expect(instances[0].creditRunwayText == "5 D 23 Hr")
     }
 
     @Test

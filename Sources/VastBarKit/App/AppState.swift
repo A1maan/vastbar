@@ -35,6 +35,22 @@ public final class AppState: ObservableObject {
     private var backoffUntil: Date?
     private var lastMenuOpenRefresh: Date?
 
+    public var estimatedHourlySpend: Double? {
+        let spend = instances.reduce(0) { partialResult, instance in
+            partialResult + (instance.hourlyChargeEstimate ?? 0)
+        }
+
+        return spend > 0 ? spend : nil
+    }
+
+    public var estimatedCreditRunway: TimeInterval? {
+        guard let balance, balance > 0, let estimatedHourlySpend else {
+            return nil
+        }
+
+        return balance / estimatedHourlySpend * 3_600
+    }
+
     public init(
         keychainStore: APIKeyStoring = KeychainStore(),
         session: HTTPClient = URLSession.shared,

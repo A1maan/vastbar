@@ -17,7 +17,30 @@
       "jupyter_token": "token-1",
       "start_date": 1713511356.0,
       "image_uuid": "pytorch/pytorch:2.2",
-      "credit_balance": 120.45
+      "credit_balance": 120.45,
+      "cpu_util": 0.26,
+      "mem_limit": 32768,
+      "mem_usage": 8192,
+      "vmem_usage": 10240,
+      "gpu_totalram": 24576,
+      "gpu_ram": 24576,
+      "gpu_util": 62,
+      "gpu_temp": 54.4,
+      "disk_name": "Samsung SSD",
+      "disk_space": 40,
+      "disk_util": 0.25,
+      "disk_usage": 0.25,
+      "storage_cost": 0.15,
+      "storage_total_cost": 0.005,
+      "instance": {
+        "gpuCostPerHour": 0.81,
+        "diskHour": 0.005,
+        "totalHour": 0.89,
+        "discountTotalHour": 0,
+        "discountedTotalPerHour": 0.84
+      },
+      "time_remaining": "5 D 23 Hr",
+      "time_remaining_isbid": ""
     },
     {
       "id": 102,
